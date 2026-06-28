@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Peace Anyanwu   Data Science Student Portfolio at MIVA Open University. Showcasing projects, skills, and academic achievements." />
+  <meta name="author" content="Peace Anyanwu" />
+  <title>Student's Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http:www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'></text></svg>" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar-inner">
+    <a href="#" class="nav-logo" data-nav="home" aria-label="Go to home">
+      Student's Portfolio
+    </a>
+    <div class="hamburger" id="hamburger" role="button" aria-label="Toggle navigation" aria-expanded="false" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="#" class="nav-link active" data-page="home"     role="listitem">Home</a></li>
+      <li><a href="#" class="nav-link"        data-page="about"    role="listitem">About</a></li>
+      <li><a href="#" class="nav-link"        data-page="projects" role="listitem">Projects</a></li>
+      <li><a href="#" class="nav-link"        data-page="planner"  role="listitem">Planner</a></li>
+      <li><a href="#" class="nav-link nav-cta" data-page="contact" role="listitem">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     PAGE: HOME
+═══════════════════════════════════════════════════════════ -->
+<main id="page-home" class="page" role="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-bg"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="container">
+      <div class="hero-content">
+        <!-- Text Column -->
+        <div>
+          <div class="hero-eyebrow">Welcome to my portfolio</div>
+          <h1 class="hero-name">Peace<br>Anyanwu</h1>
+          <div class="hero-role-wrap">
+            <span class="hero-role-prefix"></span><span id="typewriter"></span>
+          </div>
+          <p class="hero-bio">
+            A passionate Data Science undergraduate at MIVA Open University, exploring the intersection of data, technology, and human experience to build meaningful solutions.
+          </p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary btn-lg" data-nav="projects">
+              <span></span> View My Work
+            </a>
+            <a href="#" class="btn btn-outline btn-lg" data-nav="contact">
+              <span></span> Get In Touch
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-num"><span class="count-up" data-target="3">0</span>+</div>
+              <div class="hero-stat-label">Projects</div>
+            </div>
+            <div>
+              <div class="hero-stat-num"><span class="count-up" data-target="1">0</span></div>
+              <div class="hero-stat-label">Years Studying</div>
+            </div>
+            <div>
+              <div class="hero-stat-num"><span class="count-up" data-target="8">0</span></div>
+              <div class="hero-stat-label">Technologies</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">4.<span class="count-up" data-target="2">0</span></div>
+              <div class="hero-stat-label">GPA (Scale 5)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo Column -->
+        <div class="hero-photo-wrap">
+          <div class="hero-photo-ring">
+            <img src="images/peace.jpg" alt="Peace Anyanwu" class="hero-photo" />
+          </div>
+          <div class="hero-badge">100L · Data Science</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- WELCOME / BIO -->
+  <section class="section" aria-label="About summary">
+    <div class="container">
+      <div class="grid-2" style="gap:4rem;align-items:center">
+        <div class="reveal">
+          <span class="section-tag">Who I Am</span>
+          <h2>Crafting code that<br><em style="color:var(--teal)">makes a difference</em></h2>
+          <p style="margin-top:1.25rem">
+            Hello! I'm Peace, a 100-level Data Science student at MIVA Open University, Nigeria. My journey is driven by a genuine curiosity for patterns in data and a love for turning numbers into stories.
+          </p>
+          <p style="margin-top:1rem">
+            I thrive at the intersection of clean code and thoughtful design, building web applications that are not only functional but genuinely enjoyable to use. From frontend interfaces to backend logic, I approach every project with intention and rigor.
+          </p>
+          <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap">
+            <a href="#" class="btn btn-primary" data-nav="about">Learn More About Me</a>
+            <a href="#" class="btn btn-outline" data-nav="planner"> My Planner</a>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+            <div class="card" style="padding:1.5rem;text-align:center">
+              <div style="font-size:2rem;margin-bottom:.5rem"></div>
+              <h4 style="font-size:.9rem">Critical Thinking</h4>
+              <p style="font-size:.8rem;margin-top:.3rem">Analytical problem-solving approach</p>
+            </div>
+            <div class="card" style="padding:1.5rem;text-align:center">
+              <div style="font-size:2rem;margin-bottom:.5rem"></div>
+              <h4 style="font-size:.9rem">Web Development</h4>
+              <p style="font-size:.8rem;margin-top:.3rem">Modern responsive applications</p>
+            </div>
+            <div class="card" style="padding:1.5rem;text-align:center">
+              <div style="font-size:2rem;margin-bottom:.5rem"></div>
+              <h4 style="font-size:.9rem">Collaboration</h4>
+              <p style="font-size:.8rem;margin-top:.3rem">Team-first agile mindset</p>
+            </div>
+            <div class="card" style="padding:1.5rem;text-align:center">
+              <div style="font-size:2rem;margin-bottom:.5rem"></div>
+              <h4 style="font-size:.9rem">Continuous Growth</h4>
+              <p style="font-size:.8rem;margin-top:.3rem">Always learning, always building</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK SKILLS -->
+  <section class="section section--dark" aria-label="Technical skills overview">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Core Technologies</span>
+        <h2 style="color:var(--white)">My Technical Stack</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="grid-3" style="gap:1.5rem">
+        <div class="card card-dark reveal" style="padding:1.75rem">
+          <div style="font-size:2.5rem;margin-bottom:1rem"></div>
+          <h3 style="color:var(--white);font-size:1.1rem">Frontend</h3>
+          <p style="font-size:.85rem;margin-top:.5rem">HTML5, CSS3, JavaScript (ES6+), Responsive Design, Flexbox, Grid</p>
+          <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem">
+            <span class="tag tag-teal">HTML</span>
+            <span class="tag tag-teal">CSS</span>
+            <span class="tag tag-teal">JS</span>
+          </div>
+        </div>
+        <div class="card card-dark reveal reveal-delay-2" style="padding:1.75rem">
+          <div style="font-size:2.5rem;margin-bottom:1rem"></div>
+          <h3 style="color:var(--white);font-size:1.1rem">Backend & Tools</h3>
+          <p style="font-size:.85rem;margin-top:.5rem">Python, Node.js, Git, GitHub, VS Code, Linux Terminal</p>
+          <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem">
+            <span class="tag tag-amber">Python</span>
+            <span class="tag tag-amber">Git</span>
+            <span class="tag tag-amber">Node</span>
+          </div>
+        </div>
+        <div class="card card-dark reveal reveal-delay-3" style="padding:1.75rem">
+          <div style="font-size:2.5rem;margin-bottom:1rem"></div>
+          <h3 style="color:var(--white);font-size:1.1rem">Data & Systems</h3>
+          <p style="font-size:.85rem;margin-top:.5rem">MySQL, SQLite, Data Structures & Algorithms, OOP Principles</p>
+          <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem">
+            <span class="tag tag-white">SQL</span>
+            <span class="tag tag-white">DSA</span>
+            <span class="tag tag-white">OOP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS PREVIEW -->
+  <section class="section" aria-label="Project highlights">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Recent Work</span>
+        <h2>Featured Projects</h2>
+        <div class="section-divider"></div>
+        <p style="margin-top:1rem;max-width:520px;margin-left:auto;margin-right:auto">A glimpse at some of the things I've been building</p>
+      </div>
+      <div class="grid-3" style="gap:1.75rem">
+        <div class="card reveal" style="padding:1.75rem">
+          <div style="font-size:2.5rem;margin-bottom:1rem"></div>
+          <h4>Campus Marketplace</h4>
+          <p style="font-size:.85rem;margin-top:.5rem">A peer-to-peer buying and selling platform for university students built with HTML, CSS, and JavaScript.</p>
+          <a href="#" class="btn btn-outline btn-sm" style="margin-top:1.25rem" data-nav="projects">View Project →</a>
+        </div>
+        <div class="card reveal reveal-delay-2" style="padding:1.75rem">
+          <div style="font-size:2.5rem;margin-bottom:1rem"></div>
+          <h4>GPA Calculator</h4>
+          <p style="font-size:.85rem;margin-top:.5rem">An interactive tool for Nigerian university students to calculate CGPA with course credit support.</p>
+          <a href="#" class="btn btn-outline btn-sm" style="margin-top:1.25rem" data-nav="projects">View Project →</a>
+        </div>
+        <div class="card reveal reveal-delay-3" style="padding:1.75rem">
+          <div style="font-size:2.5rem;margin-bottom:1rem"></div>
+          <h4>Weather Dashboard</h4>
+          <p style="font-size:.85rem;margin-top:.5rem">A responsive weather app integrating a public API to deliver real-time forecasts with elegant visualizations.</p>
+          <a href="#" class="btn btn-outline btn-sm" style="margin-top:1.25rem" data-nav="projects">View Project →</a>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:3rem">
+        <a href="#" class="btn btn-primary btn-lg" data-nav="projects">See All Projects </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section class="section section--mid" aria-label="Multimedia introduction">
+    <div class="container">
+      <div class="grid-2" style="gap:3rem;align-items:center">
+        <div class="reveal">
+          <span class="section-tag">Hello World</span>
+          <h2 style="color:var(--white)">Watch My Introduction</h2>
+          <p style="margin-top:1rem;color:var(--gray-300)">
+            Get to know me beyond the code   my story, motivations, and what drives me to build technology for tomorrow.
+          </p>
+          <p style="margin-top:1rem;color:var(--gray-500);font-size:.85rem">
+            Also, here's a glimpse of the kind of content that inspires my learning:
+          </p>
+          <div class="media-card" style="margin-top:1.5rem">
+            <h4> Coding Playlist</h4>
+            <p>What I listen to while building projects</p>
+            <audio controls style="width:100%;border-radius:var(--radius-sm);accent-color:var(--teal)" aria-label="Coding playlist audio">
+              <source src="https:www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+              Your browser does not support the audio element.
+            </audio>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div class="media-card">
+            <h4> Introduction Video</h4>
+            <p>A short video about my CS journey at MIVA</p>
+            <div style="position:relative;padding-bottom:56.25%;border-radius:var(--radius-md);overflow:hidden;margin-top:.5rem">
+              <video
+                controls
+                preload="metadata"
+                aria-label="Student introduction video"
+                style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;background:#0A1628"
+                poster="data:image/svg+xml,<svg xmlns='http:www.w3.org/2000/svg' viewBox='0 0 800 450'><rect fill='%23112240' width='800' height='450'/><text x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-size='64' fill='%2300C9A7'></text><text x='50%25' y='65%25' dominant-baseline='middle' text-anchor='middle' font-size='20' fill='%2364748B' font-family='Inter,sans-serif'>Introduction Video</text></svg>"
+              >
+                <source src="https:www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+                Your browser does not support the video element.
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--accent" aria-label="Call to action">
+    <div class="container text-center">
+      <h2 style="color:var(--white)">Ready to collaborate?</h2>
+      <p style="color:rgba(255,255,255,.9);margin-top:1rem;max-width:480px;margin-left:auto;margin-right:auto">
+        Whether it's a project, internship opportunity, or just a conversation about tech   I'd love to hear from you.
+      </p>
+      <div style="margin-top:2rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+        <a href="#" class="btn btn-primary" data-nav="contact" style="background:var(--white);color:var(--navy)">Get In Touch </a>
+        <a href="#" class="btn btn-outline" data-nav="projects" style="background:rgba(255,255,255,.08);border-color:var(--white);color:var(--white)">View Projects </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     PAGE: ABOUT
+═══════════════════════════════════════════════════════════ -->
+<main id="page-about" class="page" role="main">
+
+  <!-- HERO -->
+  <section class="about-hero" aria-label="About me introduction">
+    <div class="container">
+      <div class="about-hero-inner">
+        <div class="about-photo-wrap">
+          <img src="images/peace.jpg" alt="Peace Anyanwu" class="about-photo" />
+          <div class="about-photo-accent"></div>
+        </div>
+        <div class="about-hero-text">
+          <span class="section-tag">About Me</span>
+          <h1>Peace Anyanwu</h1>
+          <div class="subtitle">Data Science · MIVA Open University · 100L</div>
+          <p>
+            I am a dedicated and curious Data Science undergraduate passionate about turning raw data into meaningful insights. I discovered my love for data and statistics early on, fascinated by how numbers can tell stories and drive real decisions. That curiosity brought me to MIVA Open University, where I am sharpening my skills in data analysis, Python, and machine learning.
+          </p>
+          <div style="margin-top:1.5rem;display:flex;gap:0.75rem;flex-wrap:wrap">
+            <span class="tag tag-teal"> Nigerian</span>
+            <span class="tag tag-amber"> Abuja, FCT</span>
+            <span class="tag tag-white">Batch 2025</span>
+            <span class="tag tag-white"> Full-Stack Learner</span>
+          </div>
+          <div style="margin-top:2rem">
+            <a href="#" class="btn btn-primary" data-nav="contact">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER ASPIRATIONS -->
+  <section class="section" aria-label="Career aspirations">
+    <div class="container">
+      <div class="grid-2" style="gap:4rem;align-items:start">
+        <div class="reveal">
+          <span class="section-tag">Where I'm Headed</span>
+          <h2>Career Aspirations</h2>
+          <p style="margin-top:1.25rem">
+            My long-term vision is to become a <strong>Senior Data Scientist</strong> and eventually build a <strong>data-driven startup in Africa</strong>, using machine learning and analytics to address challenges unique to our continent   from agricultural data to healthtech and financial inclusion.
+          </p>
+          <p style="margin-top:1rem">
+            In the near term, I aim to secure a software engineering internship during my 300-level, contribute to open-source projects, and earn certifications in cloud computing and cybersecurity.
+          </p>
+          <div style="margin-top:2rem;padding:1.5rem;background:var(--gray-100);border-radius:var(--radius-lg);border-left:4px solid var(--teal)">
+            <h4 style="font-size:.9rem;color:var(--navy)"> 5-Year Goal</h4>
+            <p style="font-size:.88rem;margin-top:.5rem">
+              Work as a data scientist at a leading African fintech or healthtech company, using machine learning to solve continent-wide challenges.
+            </p>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <span class="section-tag">My Journey</span>
+          <h2>Educational Background</h2>
+          <div class="timeline" style="margin-top:2rem;color:var(--navy)">
+            <div class="timeline-item">
+              <div class="timeline-year">2023 – Present</div>
+              <div class="timeline-title" style="color:var(--navy)">B.Sc. Data Science</div>
+              <div class="timeline-org" style="color:var(--amber)">MIVA Open University, Abuja</div>
+              <div class="timeline-desc" style="color:var(--gray-500)">Current CGPA: 4.2/5.0. Focus: Web Technologies, Databases, Algorithms.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2020 – 2022</div>
+              <div class="timeline-title" style="color:var(--navy)">West African Senior School Certificate</div>
+              <div class="timeline-org" style="color:var(--amber)">Government Secondary School, Enugu</div>
+              <div class="timeline-desc" style="color:var(--gray-500)">8 subjects at credit level. Best student in Mathematics & Further Mathematics.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2022 – 2023</div>
+              <div class="timeline-title" style="color:var(--navy)">Pre-Degree Programme</div>
+              <div class="timeline-org" style="color:var(--amber)">Cisco Networking Academy (Online)</div>
+              <div class="timeline-desc" style="color:var(--gray-500)">Completed Introduction to Python and Introduction to Cybersecurity courses.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SKILLS WITH BARS -->
+  <section class="section section--dark" aria-label="Technical skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Proficiency</span>
+        <h2 style="color:var(--white)">Technical Skills</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="reveal">
+          <h4 style="color:var(--teal);margin-bottom:1.5rem;font-family:var(--font-mono);font-size:.85rem;letter-spacing:.08em">LANGUAGES & MARKUP</h4>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>HTML5 / CSS3</span><span>90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>JavaScript (ES6+)</span><span>78%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>Python</span><span>72%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="72"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>SQL</span><span>65%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="65"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>C (Introduction)</span><span>45%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="45"></div></div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <h4 style="color:var(--amber);margin-bottom:1.5rem;font-family:var(--font-mono);font-size:.85rem;letter-spacing:.08em">TOOLS & FRAMEWORKS</h4>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>Git / GitHub</span><span>82%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>Responsive Web Design</span><span>85%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>VS Code</span><span>88%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>MySQL / SQLite</span><span>60%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="60"></div></div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-label"><span>Figma (UI Basics)</span><span>55%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="55"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES TABLE -->
+  <section class="section" aria-label="Current courses">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Semester 2023/2024</span>
+        <h2>Current Coursework</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div style="background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);overflow:auto;border:1px solid rgba(0,0,0,.06)" class="reveal reveal-delay-1">
+        <table class="courses-table" aria-label="Current academic courses">
+          <thead>
+            <tr>
+              <th>Course Code</th>
+              <th>Course Title</th>
+              <th>Units</th>
+              <th>Lecturer</th>
+              <th>Grade</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span style="font-family:var(--font-mono);font-size:.82rem">CSC 301</span></td>
+              <td>Web Technologies</td>
+              <td>3</td>
+              <td>Dr. Nwosu E.</td>
+              <td><span class="grade-badge grade-A">A</span></td>
+              <td><span class="tag tag-teal">Ongoing</span></td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-mono);font-size:.82rem">CSC 205</span></td>
+              <td>Data Structures & Algorithms</td>
+              <td>4</td>
+              <td>Prof. Adamu M.</td>
+              <td><span class="grade-badge grade-AB">A/B</span></td>
+              <td><span class="tag tag-teal">Ongoing</span></td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-mono);font-size:.82rem">CSC 310</span></td>
+              <td>Database Systems</td>
+              <td>3</td>
+              <td>Dr. Obi C.</td>
+              <td><span class="grade-badge grade-B">B</span></td>
+              <td><span class="tag tag-teal">Ongoing</span></td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-mono);font-size:.82rem">CSC 400</span></td>
+              <td>Software Engineering</td>
+              <td>3</td>
+              <td>Mr. Yusuf T.</td>
+              <td><span class="grade-badge grade-A">A</span></td>
+              <td><span class="tag tag-teal">Ongoing</span></td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-mono);font-size:.82rem">MTH 201</span></td>
+              <td>Discrete Mathematics</td>
+              <td>3</td>
+              <td>Dr. Eze P.</td>
+              <td><span class="grade-badge grade-A">A</span></td>
+              <td><span class="tag tag-amber">Exam Pending</span></td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-mono);font-size:.82rem">GNS 201</span></td>
+              <td>Communication in English</td>
+              <td>2</td>
+              <td>Mrs. Bello R.</td>
+              <td><span class="grade-badge grade-A">A</span></td>
+              <td><span class="tag tag-teal">Ongoing</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOBBIES & INTERESTS -->
+  <section class="section section--dark" aria-label="Hobbies and interests">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Beyond the Screen</span>
+        <h2 style="color:var(--white)">Hobbies & Interests</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="grid-3" style="gap:1.25rem">
+        <div class="interest-card reveal">
+          <div class="interest-icon"></div>
+          <h4>Reading</h4>
+          <p>Tech blogs, sci-fi novels, and biographies of African entrepreneurs</p>
+        </div>
+        <div class="interest-card reveal reveal-delay-1">
+          <div class="interest-icon"></div>
+          <h4>Chess</h4>
+          <p>Strategic thinking honed through online chess tournaments</p>
+        </div>
+        <div class="interest-card reveal reveal-delay-2">
+          <div class="interest-icon"></div>
+          <h4>UI Design</h4>
+          <p>Sketching interfaces and prototyping ideas in Figma</p>
+        </div>
+        <div class="interest-card reveal reveal-delay-1">
+          <div class="interest-icon">‍</div>
+          <h4>Running</h4>
+          <p>Morning 5K runs to clear the mind before a long coding session</p>
+        </div>
+        <div class="interest-card reveal reveal-delay-2">
+          <div class="interest-icon"></div>
+          <h4>Music Production</h4>
+          <p>Experimenting with beats using GarageBand and Audacity</p>
+        </div>
+        <div class="interest-card reveal reveal-delay-3">
+          <div class="interest-icon"></div>
+          <h4>Tech for Africa</h4>
+          <p>Following African startup ecosystems   Lagos, Nairobi, Cape Town</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     PAGE: PROJECTS
+═══════════════════════════════════════════════════════════ -->
+<main id="page-projects" class="page" role="main">
+
+  <!-- HERO -->
+  <section class="projects-hero" aria-label="Projects introduction">
+    <div class="container">
+      <span class="section-tag">Portfolio</span>
+      <h1 style="color:var(--white)">My Projects</h1>
+      <p>From classroom assignments to personal passion projects   here's what I've been building.</p>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECT -->
+  <section class="section" aria-label="Featured project">
+    <div class="container">
+      <div class="featured-project reveal">
+        <div class="featured-img"></div>
+        <div class="featured-body">
+          <span class="featured-label"> Featured Project</span>
+          <h2>Campus Marketplace</h2>
+          <p>A peer-to-peer buying and selling web application designed specifically for university students. Features include real-time listings, category filtering, a shopping cart, and secure contact between buyers and sellers   all built with vanilla HTML, CSS, and JavaScript, with no frameworks.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem">
+            <span class="tag tag-teal">HTML5</span>
+            <span class="tag tag-teal">CSS3</span>
+            <span class="tag tag-teal">JavaScript</span>
+            <span class="tag tag-amber">localStorage</span>
+            <span class="tag tag-white">Responsive</span>
+          </div>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap">
+            <a href="#" class="btn btn-primary"> Live Demo</a>
+            <a href="https:github.com" target="_blank" rel="noopener" class="btn btn-outline"> GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER -->
+  <div class="container" style="margin-bottom:1rem">
+    <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+      <button class="proj-filter-btn filter-btn active" data-cat="all">All Projects</button>
+      <button class="proj-filter-btn filter-btn" data-cat="web">Web Dev</button>
+      <button class="proj-filter-btn filter-btn" data-cat="python">Python</button>
+      <button class="proj-filter-btn filter-btn" data-cat="tool">Tools</button>
+    </div>
+  </div>
+
+  <!-- PROJECT GRID -->
+  <section class="section" style="padding-top:0" aria-label="All projects">
+    <div class="container">
+      <div class="grid-3" style="gap:1.75rem">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal" data-cat="tool">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder"><br><span style="font-size:.9rem;color:var(--gray-500);margin-top:.5rem">GPA Calculator</span></div>
+            <div class="project-img-overlay">
+              <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+              <a href="https:github.com" target="_blank" class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-num">02</div>
+            <h3>CGPA Calculator</h3>
+            <p>An interactive web tool that allows Nigerian university students to calculate their CGPA. Users can add multiple semesters, input course units and grades, and instantly see cumulative results.</p>
+            <div class="project-tags">
+              <span class="tag tag-navy">HTML</span>
+              <span class="tag tag-navy">CSS</span>
+              <span class="tag tag-navy">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm"> Demo</a>
+              <a href="https:github.com" target="_blank" rel="noopener" class="btn btn-outline btn-sm"> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal reveal-delay-1" data-cat="web">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder"><br><span style="font-size:.9rem;color:var(--gray-500);margin-top:.5rem">Weather App</span></div>
+            <div class="project-img-overlay">
+              <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+              <a href="https:github.com" target="_blank" class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-num">03</div>
+            <h3>Weather Dashboard</h3>
+            <p>A responsive weather application that fetches real-time data from the OpenWeatherMap API. Features a 5-day forecast, location search, unit toggling (°C/°F), and animated weather icons.</p>
+            <div class="project-tags">
+              <span class="tag tag-navy">JavaScript</span>
+              <span class="tag tag-navy">REST API</span>
+              <span class="tag tag-navy">Async/Await</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm"> Demo</a>
+              <a href="https:github.com" target="_blank" rel="noopener" class="btn btn-outline btn-sm"> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal reveal-delay-2" data-cat="python">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder"><br><span style="font-size:.9rem;color:var(--gray-500);margin-top:.5rem">Python CLI</span></div>
+            <div class="project-img-overlay">
+              <a href="https:github.com" target="_blank" class="btn btn-primary btn-sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-num">04</div>
+            <h3>Student Record System</h3>
+            <p>A command-line Python application for managing student records in a fictional university registrar. Supports CRUD operations, data persistence via JSON files, and search/sort functionality.</p>
+            <div class="project-tags">
+              <span class="tag tag-navy">Python</span>
+              <span class="tag tag-navy">OOP</span>
+              <span class="tag tag-navy">JSON</span>
+              <span class="tag tag-navy">CLI</span>
+            </div>
+            <div class="project-links">
+              <a href="https:github.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm"> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card reveal" data-cat="web">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder"><br><span style="font-size:.9rem;color:var(--gray-500);margin-top:.5rem">Quiz App</span></div>
+            <div class="project-img-overlay">
+              <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+              <a href="https:github.com" target="_blank" class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-num">05</div>
+            <h3>CS Quiz Platform</h3>
+            <p>A timed multiple-choice quiz web app covering core CS topics. Features randomized questions, score tracking, a leaderboard stored in localStorage, and a detailed results review screen.</p>
+            <div class="project-tags">
+              <span class="tag tag-navy">HTML</span>
+              <span class="tag tag-navy">CSS Grid</span>
+              <span class="tag tag-navy">JS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm"> Demo</a>
+              <a href="https:github.com" target="_blank" rel="noopener" class="btn btn-outline btn-sm"> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card reveal reveal-delay-1" data-cat="tool">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder"><br><span style="font-size:.9rem;color:var(--gray-500);margin-top:.5rem">Note Taker</span></div>
+            <div class="project-img-overlay">
+              <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+              <a href="https:github.com" target="_blank" class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-num">06</div>
+            <h3>Smart Note Taker</h3>
+            <p>A browser-based Markdown note-taking app with tag support, full-text search, color-coded categories, and auto-save via localStorage. Inspired by Notion's minimalist philosophy.</p>
+            <div class="project-tags">
+              <span class="tag tag-navy">JavaScript</span>
+              <span class="tag tag-navy">Markdown</span>
+              <span class="tag tag-navy">localStorage</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm"> Demo</a>
+              <a href="https:github.com" target="_blank" rel="noopener" class="btn btn-outline btn-sm"> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card reveal reveal-delay-2" data-cat="python">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder"><br><span style="font-size:.9rem;color:var(--gray-500);margin-top:.5rem">Data Analysis</span></div>
+            <div class="project-img-overlay">
+              <a href="https:github.com" target="_blank" class="btn btn-primary btn-sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-num">07</div>
+            <h3>Sales Data Analyser</h3>
+            <p>A Python script that reads CSV sales data, computes monthly revenue summaries, identifies top-performing products, and generates visualizations using Matplotlib and pandas.</p>
+            <div class="project-tags">
+              <span class="tag tag-navy">Python</span>
+              <span class="tag tag-navy">pandas</span>
+              <span class="tag tag-navy">Matplotlib</span>
+            </div>
+            <div class="project-links">
+              <a href="https:github.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm"> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GITHUB CTA -->
+  <section class="section section--mid" aria-label="GitHub invitation">
+    <div class="container text-center">
+      <div style="font-size:3rem;margin-bottom:1rem"></div>
+      <h2 style="color:var(--white)">More on GitHub</h2>
+      <p style="color:var(--gray-300);max-width:480px;margin:1rem auto">
+        These are just the highlights. My GitHub has additional experiments, coursework, and open-source contributions.
+      </p>
+      <a href="https:github.com" target="_blank" rel="noopener" class="btn btn-primary btn-lg" style="margin-top:1.5rem">
+         Visit My GitHub
+      </a>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     PAGE: ACADEMIC PLANNER
+═══════════════════════════════════════════════════════════ -->
+<main id="page-planner" class="page" role="main">
+
+  <!-- HERO -->
+  <section class="planner-hero" aria-label="Academic planner introduction">
+    <div class="container">
+      <span class="section-tag">Stay Organised</span>
+      <h1 style="color:var(--white)">Academic Planner</h1>
+      <p>Manage your tasks, deadlines, and study goals   all in one place. Your data is saved locally.</p>
+    </div>
+  </section>
+
+  <!-- PLANNER APP -->
+  <section class="section section--dark" aria-label="Task management">
+    <div class="container">
+      <!-- Summary Cards -->
+      <div class="planner-summary" role="region" aria-label="Task summary">
+        <div class="summary-card">
+          <div class="summary-num" id="summary-total">0</div>
+          <div class="summary-label">Total Tasks</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-num" id="summary-pending" style="color:var(--amber)">0</div>
+          <div class="summary-label">Pending</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-num" id="summary-completed" style="color:var(--success)">0</div>
+          <div class="summary-label">Completed</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-num" id="summary-overdue" style="color:var(--danger)">0</div>
+          <div class="summary-label">Overdue</div>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div style="background:var(--navy-mid);border-radius:var(--radius-lg);padding:1.25rem;margin-bottom:2rem;border:1px solid rgba(255,255,255,.06)">
+        <div style="display:flex;justify-content:space-between;margin-bottom:.5rem;font-size:.82rem;color:var(--gray-500)">
+          <span style="font-family:var(--font-mono)">COMPLETION PROGRESS</span>
+          <span id="progress-pct" style="color:#7dd3c7;font-weight:700">0%</span>
+        </div>
+        <div style="height:8px;background:rgba(255,255,255,.08);border-radius:4px;overflow:hidden">
+          <div id="progress-fill" style="height:100%;background:linear-gradient(90deg,var(--teal),var(--amber));border-radius:4px;width:0;transition:width .8s ease"></div>
+        </div>
+      </div>
+
+      <!-- Layout -->
+      <div class="planner-layout">
+
+        <!-- Sidebar: Add Task Form -->
+        <aside class="planner-sidebar" aria-label="Add task form">
+          <div class="sidebar-header">
+            <h3> Add New Task</h3>
+            <p>Fill in the details to add a task to your planner.</p>
+          </div>
+          <form class="task-form" id="taskForm" novalidate aria-label="New task form">
+            <div class="form-group">
+              <label class="form-label" for="taskTitle">Task Title *</label>
+              <input
+                type="text"
+                id="taskTitle"
+                class="form-control"
+                placeholder="e.g. Finish assignment…"
+                maxlength="120"
+                required
+                aria-required="true"
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="taskCourse">Course / Subject</label>
+              <input
+                type="text"
+                id="taskCourse"
+                class="form-control"
+                placeholder="e.g. CSC 301"
+                maxlength="40"
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="taskDueDate">Due Date *</label>
+              <input
+                type="date"
+                id="taskDueDate"
+                class="form-control"
+                required
+                aria-required="true"
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="taskPriority">Priority Level</label>
+              <select id="taskPriority" class="form-control priority-select" aria-label="Task priority">
+                <option value="high"> High Priority</option>
+                <option value="medium" selected> Medium Priority</option>
+                <option value="low"> Low Priority</option>
+              </select>
+            </div>
+            <button type="submit" id="addTaskBtn" class="btn btn-primary" style="width:100%;justify-content:center">
+              + Add Task
+            </button>
+            <button type="button" id="cancelEditBtn" class="btn btn-outline hidden" style="width:100%;justify-content:center;margin-top:.75rem">
+               Cancel Edit
+            </button>
+          </form>
+
+          <!-- Clear Completed -->
+          <div style="padding:1rem 1.5rem;border-top:1px solid rgba(255,255,255,.06)">
+            <button id="clearCompletedBtn" class="btn btn-sm" style="color:var(--danger);background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.2);width:100%;justify-content:center">
+               Clear Completed Tasks
+            </button>
+          </div>
+        </aside>
+
+        <!-- Main: Task List -->
+        <div class="planner-main" role="region" aria-label="Task list">
+          <!-- Controls -->
+          <div class="planner-controls" role="toolbar" aria-label="Task filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+            <button class="filter-btn" data-filter="high"> High Priority</button>
+            <div class="search-wrap">
+              <span class="search-icon" aria-hidden="true"></span>
+              <input
+                type="search"
+                id="taskSearch"
+                placeholder="Search tasks…"
+                aria-label="Search tasks"
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <!-- Task List -->
+          <div class="task-list" id="taskList" role="list" aria-label="Academic tasks">
+            <!-- Rendered by JavaScript -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section class="section" aria-label="Study tips">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Study Smarter</span>
+        <h2>Productivity Tips</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="grid-3" style="gap:1.5rem">
+        <div class="card reveal" style="padding:1.75rem">
+          <div style="font-size:2rem;margin-bottom:.75rem"></div>
+          <h4>Pomodoro Technique</h4>
+          <p style="font-size:.88rem;margin-top:.5rem">Study in 25-minute focused sprints with 5-minute breaks. After 4 cycles, take a longer 20-minute break.</p>
+        </div>
+        <div class="card reveal reveal-delay-1" style="padding:1.75rem">
+          <div style="font-size:2rem;margin-bottom:.75rem"></div>
+          <h4>Weekly Planning</h4>
+          <p style="font-size:.88rem;margin-top:.5rem">Every Sunday evening, review upcoming tasks and set priorities for the week ahead. Small habits compound.</p>
+        </div>
+        <div class="card reveal reveal-delay-2" style="padding:1.75rem">
+          <div style="font-size:2rem;margin-bottom:.75rem"></div>
+          <h4>Two-Minute Rule</h4>
+          <p style="font-size:.88rem;margin-top:.5rem">If a task takes less than two minutes, do it immediately. Don't let small tasks pile up on your list.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     PAGE: CONTACT
+═══════════════════════════════════════════════════════════ -->
+<main id="page-contact" class="page" role="main">
+
+  <!-- HERO -->
+  <section class="contact-hero" aria-label="Contact introduction">
+    <div class="container">
+      <span class="section-tag">Let's Connect</span>
+      <h1>Get In Touch</h1>
+      <p>Have a project idea, internship opportunity, or just want to chat about tech? I'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section section--dark" aria-label="Contact form and information">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- FORM -->
+        <div class="contact-form-card reveal" role="region" aria-label="Contact form">
+          <h3>Send Me a Message</h3>
+          <p>I typically respond within 24 hours during weekdays.</p>
+
+          <!-- Success Banner -->
+          <div class="success-banner" id="successBanner" role="alert" aria-live="polite">
+            <span></span>
+            <span>Your message has been sent! I'll get back to you soon.</span>
+          </div>
+
+          <form id="contactForm" novalidate aria-label="Contact form">
+            <div class="form-group">
+              <label class="form-label" for="contactName">Full Name *</label>
+              <input
+                type="text"
+                id="contactName"
+                class="form-control"
+                placeholder="Your full name"
+                required
+                aria-required="true"
+                autocomplete="name"
+              />
+              <div class="form-error" id="contactNameError" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactEmail">Email Address *</label>
+              <input
+                type="email"
+                id="contactEmail"
+                class="form-control"
+                placeholder="your.email@example.com"
+                required
+                aria-required="true"
+                autocomplete="email"
+              />
+              <div class="form-error" id="contactEmailError" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactPhone">Phone Number *</label>
+              <input
+                type="tel"
+                id="contactPhone"
+                class="form-control"
+                placeholder="+234 800 000 0000"
+                required
+                aria-required="true"
+                autocomplete="tel"
+              />
+              <div class="form-error" id="contactPhoneError" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactMessage">Message *</label>
+              <textarea
+                id="contactMessage"
+                class="form-control"
+                placeholder="Tell me about your project or opportunity…"
+                rows="5"
+                required
+                aria-required="true"
+              ></textarea>
+              <div class="form-error" id="contactMessageError" role="alert"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center">
+               Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- INFO SIDEBAR -->
+        <div class="reveal reveal-delay-2">
+          <div class="contact-info-card">
+            <h3 style="color:var(--white);margin-bottom:1rem">Contact Information</h3>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"></div>
+              <div>
+                <div class="contact-info-label">Email</div>
+                <div class="contact-info-value">peace.anyanwu@student.miva.edu.ng</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"></div>
+              <div>
+                <div class="contact-info-label">Phone</div>
+                <div class="contact-info-value">+234 803 000 0000</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"></div>
+              <div>
+                <div class="contact-info-label">Location</div>
+                <div class="contact-info-value">Abuja, FCT, Nigeria</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"></div>
+              <div>
+                <div class="contact-info-label">University</div>
+                <div class="contact-info-value">MIVA Open University</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"></div>
+              <div>
+                <div class="contact-info-label">Availability</div>
+                <div class="contact-info-value">Mon – Fri, 9am – 6pm WAT</div>
+              </div>
+            </div>
+
+            <div style="margin-top:1.5rem">
+              <p style="font-size:.8rem;color:var(--gray-500);margin-bottom:.75rem;font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.06em">Social Links</p>
+              <div class="social-links">
+                <a href="https:github.com" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub profile">
+                   GitHub
+                </a>
+                <a href="https:linkedin.com" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn profile">
+                   LinkedIn
+                </a>
+                <a href="https:twitter.com" target="_blank" rel="noopener" class="social-btn" aria-label="Twitter profile">
+                   Twitter
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Open to opportunities -->
+          <div style="margin-top:1.5rem;background:rgba(0,201,167,.08);border:1px solid rgba(0,201,167,.25);border-radius:var(--radius-lg);padding:1.5rem">
+            <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.75rem">
+              <div style="width:10px;height:10px;background:var(--teal);border-radius:50%;animation:pulse-teal 2s infinite"></div>
+              <span style="color:var(--teal);font-family:var(--font-mono);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em">Open to Opportunities</span>
+            </div>
+            <p style="font-size:.88rem;color:var(--gray-300)">
+              Currently looking for internship positions in software development, web design, or data analysis. Also open to freelance and collaboration opportunities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" aria-label="Frequently asked questions">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Quick Answers</span>
+        <h2>Common Questions</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="grid-2" style="gap:1.5rem">
+        <div class="card reveal" style="padding:1.75rem">
+          <h4>Are you available for freelance work?</h4>
+          <p style="font-size:.9rem;margin-top:.5rem">Yes! I take on small-to-medium web development and design projects during semester breaks and weekends.</p>
+        </div>
+        <div class="card reveal reveal-delay-1" style="padding:1.75rem">
+          <h4>What type of internship are you seeking?</h4>
+          <p style="font-size:.9rem;margin-top:.5rem">I'm looking for software engineering, frontend development, or data analysis internships   remote or Abuja-based.</p>
+        </div>
+        <div class="card reveal reveal-delay-2" style="padding:1.75rem">
+          <h4>Can you collaborate on a student project?</h4>
+          <p style="font-size:.9rem;margin-top:.5rem">Absolutely! I love cross-disciplinary projects. Reach out and let's discuss what you're building.</p>
+        </div>
+        <div class="card reveal reveal-delay-3" style="padding:1.75rem">
+          <h4>How quickly do you respond?</h4>
+          <p style="font-size:.9rem;margin-top:.5rem">I aim to reply within 24 hours on weekdays. For urgent matters, calling or WhatsApp is fastest.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER (shared)
+═══════════════════════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.5rem">Student's Portfolio</div>
+        <p>Computer Science Student at MIVA Open University. Building the future of African tech, one commit at a time.</p>
+        <div style="margin-top:1rem;display:flex;gap:.5rem;flex-wrap:wrap">
+          <span class="tag tag-white" style="font-size:.72rem"> MIVA Open University</span>
+          <span class="tag tag-teal" style="font-size:.72rem"> Abuja, Nigeria</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <strong style="color:var(--gray-300);font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.5rem;display:block">Quick Links</strong>
+        <a href="#" data-nav="home">Home</a>
+        <a href="#" data-nav="about">About Me</a>
+        <a href="#" data-nav="projects">Projects</a>
+        <a href="#" data-nav="planner">Academic Planner</a>
+        <a href="#" data-nav="contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span>Peace Anyanwu</span>. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:.75rem">Made with  &amp; <span>lots of coffee</span> </span>
+    </div>
+  </div>
+</footer>
+
+<!-- Hidden class utility -->
+<style>.hidden{display:none!important}</style>
+
+<script src="js/main.js"></script>
+</body>
+</html>
